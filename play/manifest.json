@@ -1,0 +1,18 @@
+{
+    "name": "Rock Paper Scissors Online",
+    "short_name": "RPS Online",
+    "start_url": "./#/game/rps",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#232428",
+    "theme_color": "#17181c",
+    "description": "Real-time 1v1 Rock Paper Scissors, free in your browser.",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {"src": "icons/Icon-192.png?v=3551134348", "sizes": "192x192", "type": "image/png"},
+        {"src": "icons/Icon-512.png?v=3223889739", "sizes": "512x512", "type": "image/png"},
+        {"src": "icons/Icon-maskable-192.png?v=3223522698", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+        {"src": "icons/Icon-maskable-512.png?v=2391911814", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    ]
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Bản Flutter (phần CHƠI) — phát ở https://relax.kingpes.net/play/ .
+       Build với --base-href /play/ (xem tool/private_web_site/build.sh).
+       Trang cho Google đọc là HTML tĩnh sinh từ tool/private_web_site/build_site.dart;
+       trang này vẽ bằng canvas, không có chữ ⇒ noindex để Google không lập
+       chỉ mục một trang trống. -->
+  <base href="/play/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Rock Paper Scissors Online – Kingpes Relax</title>
+  <meta name="description" content="Play Rock Paper Scissors online for free: real-time 1v1 duels right in your browser.">
+  <meta name="theme-color" content="#17181c">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="RPS Online">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png?v=3551134348">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=311024927">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html,body{margin:0;height:100%;background:#232428}
+    #boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;color:#cfcfcf;font:600 16px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;transition:opacity .3s}
+    #boot img{width:96px;height:96px;border-radius:22px;box-shadow:0 10px 30px #0008}
+    #boot i{width:180px;height:6px;border-radius:3px;background:#ffffff1a;overflow:hidden;position:relative}
+    #boot i::after{content:"";position:absolute;inset:0;width:40%;border-radius:3px;background:#8ee02a;animation:b 1.1s ease-in-out infinite}
+    @keyframes b{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
+  </style>
+</head>
+<body>
+  <!-- Màn chờ HTML trong lúc tải engine + code (vài MB): không có nó là trang
+       đen trơn vài giây. flutter_bootstrap.js gỡ nó khi app vẽ khung đầu. -->
+  <div id="boot"><img src="icons/Icon-192.png?v=3551134348" alt=""><i></i></div>
+  <noscript><p style="color:#fff;text-align:center">Trò chơi cần bật JavaScript. <a href="/" style="color:#c9f27a">Về trang chủ</a></p></noscript>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

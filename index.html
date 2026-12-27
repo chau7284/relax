@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kingpes Relax – Free online games in your browser</title>
+<meta name="description" content="Play free online games right in your browser, no install needed: real-time 1v1 Rock Paper Scissors against other players. More games coming soon.">
+<link rel="canonical" href="https://relax.kingpes.net/">
+<link rel="alternate" hreflang="en" href="https://relax.kingpes.net/">
+<link rel="alternate" hreflang="vi" href="https://relax.kingpes.net/vi/">
+<link rel="alternate" hreflang="x-default" href="https://relax.kingpes.net/">
+<meta name="theme-color" content="#17181c">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=e13c85d2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=faa707ee">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kingpes Relax">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Kingpes Relax – Free online games in your browser">
+<meta property="og:description" content="Play free online games right in your browser, no install needed: real-time 1v1 Rock Paper Scissors against other players. More games coming soon.">
+<meta property="og:url" content="https://relax.kingpes.net/">
+<meta property="og:image" content="https://relax.kingpes.net/img/og-rps-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>@font-face{font-family:Bungee;src:url(/fonts/bungee.woff) format("woff");font-display:swap}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#232428 radial-gradient(1200px 600px at 50% -200px,#3a3d45,transparent);color:#f2f2f2;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:#c9f27a}
+img{max-width:100%;height:auto}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.top{background:linear-gradient(#2b2d33,#17181c);border-bottom:1px solid #000}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:22px Bungee,system-ui,sans-serif}
+.logo img{border-radius:8px}
+.top nav{display:flex;gap:18px;flex-wrap:wrap}
+.top nav a{color:#e6e6e6;text-decoration:none;font-weight:700;padding:10px 0}
+.top nav a:hover{color:#c9f27a}
+h1,h2{font-family:Bungee,system-ui,sans-serif;font-weight:400;line-height:1.15;letter-spacing:.5px}
+h1{font-size:clamp(34px,6vw,56px);margin:.2em 0;text-shadow:3px 4px 0 rgba(0,0,0,.45)}
+h2{font-size:clamp(24px,3.4vw,32px);margin:1.8em 0 .5em}
+h3{font-size:20px;margin:0 0 .4em}
+.lead{font-size:19px;color:#d8d8d8;max-width:640px}
+.hero{padding:40px 20px 16px}
+.hero-hub{text-align:center}.hero-hub .lead{margin:0 auto}
+/* Vùng giới thiệu lớn: cao trọn màn đầu, chữ trái + 3 điện thoại phải (user chốt 2026-12-26) */
+.feat{position:relative;overflow:hidden;min-height:calc(100vh - 65px);min-height:calc(100svh - 65px);display:flex;align-items:center;padding:40px 0;background:radial-gradient(900px 640px at 74% 50%,rgba(142,224,42,.30),rgba(63,156,7,.10) 45%,transparent 72%),radial-gradient(#ffffff10 1px,transparent 1.6px) 0 0/22px 22px}
+.feat-game{min-height:calc(92vh - 65px);min-height:calc(92svh - 65px)}
+.feat-in{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:48px;width:100%}
+.hub-h1{font:800 15px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:#c9f27a;margin:0 0 4px;text-shadow:none}
+.feat-title,.feat-game h1{font-size:clamp(36px,min(5.4vw,8.5vh),78px);margin:0 0 .3em;text-shadow:4px 5px 0 rgba(0,0,0,.45)}
+.feat-title a{color:#fff;text-decoration:none}.feat-title a:hover{color:#c9f27a}
+.feat .lead{font-size:clamp(17px,1.5vw,20px);max-width:560px}
+.feats{list-style:none;padding:0;margin:24px 0 6px;display:grid;grid-template-columns:repeat(2,max-content);gap:12px}
+.feats li{display:flex;align-items:center;gap:10px;padding:8px 18px 8px 10px;border-radius:16px;background:#ffffff12;border:1px solid #ffffff24;font-weight:800;font-size:16px;transition:transform .15s,border-color .15s}
+.feats li:hover{transform:translateY(-2px);border-color:#8ee02a}
+.feats img{width:36px;height:36px}
+.feat .actions{margin-top:26px}.feat .badges{margin-top:18px}
+.phones{position:relative;height:min(620px,calc(100svh - 150px));min-height:420px}
+.phone{margin:0;aspect-ratio:518/1040;padding:9px;background:#0e0f12;border:2px solid #3a3c44;border-radius:36px;box-shadow:0 24px 50px #000a,inset 0 0 0 2px #000}
+.phone img{display:block;width:100%;height:100%;object-fit:cover;border-radius:27px}
+.phones .phone{position:absolute;left:50%;animation:bob 4.5s ease-in-out infinite}
+.p-mid{height:100%;top:0;transform:translateX(-50%);z-index:2}
+.p-left{height:84%;top:10%;transform:translateX(-122%) rotate(-9deg);animation-delay:-1.5s!important;filter:brightness(.85)}
+.p-right{height:84%;top:10%;transform:translateX(22%) rotate(9deg);animation-delay:-3s!important;filter:brightness(.85)}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -14px}}
+@media (max-height:780px) and (min-width:901px){.feat{padding:24px 0}.feat .lead{font-size:16px;margin:.4em 0}.feats{margin-top:16px;gap:10px}.feats li{padding:6px 14px 6px 8px;font-size:15px}.feats img{width:30px;height:30px}.feat .actions{margin-top:18px}.feat .badges{display:none}.phones{min-height:360px}}
+@media (prefers-reduced-motion:reduce){.phones .phone{animation:none}}
+/* Trận mô phỏng (duelSim) — chép số đo màn đấu, khung 400px: 1px = .25cqw. Màu: design_tokens.dart */
+.phone.sim{container-type:size}
+.sim-scr{position:relative;height:100%;border-radius:27px;overflow:hidden;background:#3a3a3a radial-gradient(#ffffff0d 1px,transparent 1.5px) 0 0/3cqw 3cqw;display:flex;flex-direction:column;gap:1.5cqw;padding:2.5cqw;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#5a3f14;user-select:none}
+.sim-pan{flex:1;position:relative;border-radius:8.5cqw;border:1.5cqw solid #e6b477;background:linear-gradient(#f8e3b6,#eed198);box-shadow:inset 0 0 0 .5cqw #d9a95f;padding:3.5cqw}
+.sim-who{display:flex;align-items:center;gap:3cqw}.sim-who>span:last-child{display:flex;flex-direction:column;gap:.5cqw}
+.sim-av{display:grid;place-items:center;flex:none;width:15.5cqw;height:15.5cqw;border-radius:50%;background:radial-gradient(circle at 40% 35%,#dfe6f3,#9fb0cc);box-shadow:0 0 0 .9cqw var(--r,#fff),0 0 3.5cqw var(--r,#fff);font-size:8.5cqw;line-height:1}
+.sim-name{font-weight:800;font-size:5.25cqw;line-height:1.1;color:#2f6bff}
+.sim-star{font-size:4.2cqw;line-height:1}.sim-star span{font-weight:700;font-size:3.6cqw;color:#5a3f14;margin-left:.6cqw}
+.sim-flags{display:flex;gap:1.5cqw;font-style:normal}.sim-flags i{font-style:normal;font-size:5cqw;line-height:1.2;opacity:.22}
+.sim-flags i.on{opacity:1}.sim-flags i.pop{animation:flagin .45s cubic-bezier(.3,1.8,.5,1)}.sim-flags i.big{animation-duration:.65s;--k:1.25}
+@keyframes flagin{0%{transform:scale(0) rotate(30deg)}100%{transform:scale(var(--k,1)) rotate(0)}}
+.sim-top>.sim-flags{position:absolute;top:4.5cqw;right:4.5cqw}
+.sim-lock{position:absolute;top:13cqw;right:4.5cqw;font-weight:700;font-size:3.25cqw;color:#9a7c3f}.sim-lock[hidden]{display:none}
+.sim-bot{display:flex;flex-direction:column;justify-content:flex-end}
+.sim-brow{position:absolute;top:4cqw;left:4.5cqw;right:4.5cqw;display:flex;justify-content:space-between;align-items:center}
+.sim-bot .sim-star{font-size:4.2cqw}.sim-bot .sim-star span{font-size:3.25cqw}
+.sim-bars{display:flex;justify-content:center;gap:2cqw;margin-bottom:3cqw}.sim-bars i{width:6.5cqw;height:2.5cqw;border-radius:1.25cqw;background:#0000002e}.sim-bars i.w{background:#8ee02a}.sim-bars i.l{background:#ff5b5b}
+.sim-picks{display:flex;gap:2.25cqw}
+.sim-picks span{flex:1;display:grid;place-items:center;height:17.5cqw;border-radius:4cqw;background:linear-gradient(#8ee02a,#3f9c07);border:.5cqw solid #2e7a05;box-shadow:0 1.25cqw 0 #256205}
+.sim-picks span.on{border:.75cqw solid #fff;box-shadow:0 1.25cqw 0 #256205,0 0 3.5cqw #8ee02a99}
+.sim-picks img{width:56%;height:auto}
+.sim-picks .sim-chat{flex:none;width:18.5cqw;height:15.5cqw;align-self:flex-end;border-radius:4cqw 4cqw 1cqw 4cqw;box-shadow:0 1cqw 0 #256205;display:flex;justify-content:center;align-items:center;gap:1.25cqw}
+.sim-chat i{width:2.25cqw;height:2.25cqw;border-radius:50%;background:#fff}
+.sim-duel{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.5cqw;pointer-events:none}
+.sim-hand{display:grid;place-items:center;width:24cqw;height:24cqw;border-radius:5cqw;background:linear-gradient(#8ee02a,#3f9c07);border:.75cqw solid #2e7a05;box-shadow:0 1.5cqw 0 #256205,0 2.5cqw 4.5cqw #00000080}
+.sim-hand img{width:66%;height:auto}.sim-hand b{font-size:11.75cqw;line-height:1.2;font-weight:400}
+.sim-hand.empty{visibility:hidden}
+.sim-hand.fly[data-s=t]{animation:flyT .45s cubic-bezier(.34,1.56,.64,1)}.sim-hand.fly[data-s=b]{animation:flyB .45s cubic-bezier(.34,1.56,.64,1)}
+@keyframes flyT{from{transform:translateY(-17.8cqw) scale(.72)}}@keyframes flyB{from{transform:translateY(17.8cqw) scale(.72)}}
+.sim-sec,.sim-badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.sim-sec{font-weight:800;font-size:11.5cqw;color:#ff1717;text-shadow:0 0 2.5cqw #ffffffe6,.5cqw .75cqw 0 #00000073}.sim-sec.small{font-size:6.5cqw}.sim-sec[hidden]{display:none}
+.sim-badge{display:none;padding:1.75cqw 4cqw;border-radius:3.5cqw;border:.75cqw solid #fff;font-weight:800;font-size:5.5cqw;color:#fff;white-space:nowrap;text-shadow:0 .5cqw 1cqw #0006;box-shadow:0 1.5cqw 4cqw #0009}
+.sim-badge.show{display:block;animation:badge .28s cubic-bezier(.34,1.56,.64,1)}
+@keyframes badge{from{transform:translate(-50%,-50%) scale(.5)}}
+.sim-badge.win{background:linear-gradient(#8ee02a,#3f9c07)}.sim-badge.lose{background:linear-gradient(#ff7b7b,#d32020)}.sim-badge.draw{background:linear-gradient(#ffd24a,#e08a05)}
+.sim-bub{position:absolute;z-index:3;padding:2.5cqw 3.5cqw;background:#fff;border:.75cqw solid #e6b477;font-size:8cqw;line-height:1.2;box-shadow:0 1cqw 2.5cqw #0003;white-space:nowrap;pointer-events:none}
+.sim-bub.ph{padding:2cqw 3.5cqw;background:linear-gradient(#8ee02a,#3f9c07);border:.5cqw solid #fff;font-weight:800;font-size:3.5cqw;color:#fff;text-shadow:0 .4cqw .8cqw #0006}
+.sim-bub.mine{right:12%;border-radius:5cqw 5cqw 1cqw 5cqw;animation:bubUp 1.5s forwards}
+.sim-bub.theirs{left:12%;border-radius:5cqw 5cqw 5cqw 1cqw;animation:bubDown 1.5s forwards}
+@keyframes bubUp{0%{top:81%;transform:scale(.4)}18%{transform:scale(1)}72%{opacity:1}100%{top:10%;transform:translateX(-2cqw);opacity:0}}
+@keyframes bubDown{0%{top:16%;transform:scale(.4)}18%{transform:scale(1)}72%{opacity:1}100%{top:84%;transform:translateX(2cqw);opacity:0}}
+.sim-end{position:absolute;inset:0;z-index:5;background:#3a3a3a radial-gradient(#ffffff0d 1px,transparent 1.5px) 0 0/3cqw 3cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9cqw;animation:fade .35s}
+.sim-end[hidden]{display:none}@keyframes fade{from{opacity:0}}
+.sim-card{position:relative;width:88%;border-radius:6cqw;border:1.5cqw solid #e6b477;background:linear-gradient(#f8e3b6,#eed198);box-shadow:inset 0 0 0 .5cqw #d9a95f,0 3cqw 6cqw #0008;padding:12cqw 4cqw 6cqw;text-align:center}
+.sim-ribbon{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);padding:2cqw 7cqw;border-radius:2cqw;background:linear-gradient(#8ee02a,#3f9c07);border:.6cqw solid #2e7a05;font:7cqw Bungee,system-ui,sans-serif;color:#fff;white-space:nowrap;text-shadow:.5cqw .75cqw 0 #0005}
+.sim-big{font:10cqw Bungee,system-ui,sans-serif;color:#fff;text-shadow:.75cqw 1cqw 0 #0005;line-height:1.1;margin-bottom:4cqw}
+.sim-vs{display:flex;align-items:center;justify-content:space-around}
+.sim-p{display:flex;flex-direction:column;align-items:center;gap:2cqw}.sim-p small{font-weight:700;font-size:3cqw;color:#9a7c3f}
+.sim-score{font-weight:800;font-size:9cqw;color:#2f6bff}
+.sim-delta{display:flex;justify-content:center;gap:5cqw;margin-top:4cqw;font-weight:800;font-size:4cqw;color:#d32020}
+.sim-delta.w{color:#3f9c07}
+.sim-ok{padding:2.5cqw 14cqw;border-radius:4cqw;background:linear-gradient(#8ee02a,#3f9c07);border:.75cqw solid #4fc3ff;box-shadow:0 1.25cqw 0 #256205;font:7cqw Bungee,system-ui,sans-serif;color:#fff;text-shadow:.4cqw .6cqw 0 #0005}
+@media (prefers-reduced-motion:reduce){.sim-hand.fly,.sim-flags i.pop,.sim-badge.show,.sim-end{animation:none}}
+@media (max-width:900px){.feat-in>.sim-fan{order:-1}.sim-fan.phones{height:min(600px,62svh)}.feat:has(.sim-fan){padding-top:16px}}
+@media (max-width:900px){.feat,.feat-game{min-height:0;padding:32px 0 40px}.feat-in{grid-template-columns:1fr;gap:28px;text-align:center}.feat .lead{margin:0 auto}.feats,.feat .actions,.feat .badges{justify-content:center}.feats{margin-left:auto;margin-right:auto}.phones{height:440px;min-height:0}}
+@media (max-width:520px){.feats{grid-template-columns:1fr}.phones{height:360px}.phone{padding:6px;border-radius:24px}.phone img{border-radius:18px}}
+.gallery-sec h2{margin-top:1.2em}
+.gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.gallery .phone{width:100%;transition:transform .2s}.gallery .phone:hover{transform:translateY(-8px) rotate(-1deg)}
+@media (max-width:900px){.gallery{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:42%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.gallery .phone{scroll-snap-align:center}}
+.about{padding-top:8px}.about h2{font-size:24px}.about p{max-width:820px;color:#cfcfcf}
+.more .grid{padding-top:0}
+.crumbs{padding-top:18px;font-size:15px;color:#aaa}.crumbs a{color:#ccc}
+.badges,.tags{list-style:none;padding:0;margin:14px 0;display:flex;flex-wrap:wrap;gap:8px}
+.badges li,.tags li{background:#ffffff14;border:1px solid #ffffff26;border-radius:999px;padding:4px 12px;font-size:14px;font-weight:700}
+.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px}.actions.center{justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 26px;line-height:1.1;border-radius:999px;background:linear-gradient(#8ee02a,#3f9c07);border:3px solid #2e7a05;box-shadow:0 5px 0 #256205;color:#fff;font:18px Bungee,system-ui,sans-serif;text-decoration:none;text-shadow:1px 2px 0 rgba(0,0,0,.35);transition:transform .1s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #256205}
+.btn-ghost{background:#ffffff12;border-color:#ffffff40;box-shadow:0 5px 0 #0006}
+.btn-big{font-size:22px;min-height:58px;padding:12px 34px}
+.card .actions{gap:10px}.card .btn{font-size:15px;min-height:44px;padding:8px 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;padding-top:24px;padding-bottom:16px}
+.card{background:#2b2d33;border:1px solid #ffffff1a;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px #0006}
+.card-art{display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;background:radial-gradient(circle,#8ee02a,#3f9c07)}
+.card-art img{width:62%}
+.card-art.soon{background:#ffffff0d;font:64px Bungee,sans-serif;color:#ffffff59}
+.card-soon{opacity:.7}
+.card-body{padding:16px 20px 22px}.card-body h2{margin:0 0 .2em;font-size:24px}.card-body h2 a{color:#fff;text-decoration:none}
+.card-body p{margin:0;color:#cfcfcf}
+.prose p,.prose>section>ul,.steps,.prose details,.prose .lead{max-width:900px}
+.prose ul{padding-left:1.2em}
+.guide h1{margin-top:.3em}.guide .lead{margin-bottom:.4em}
+.prose table{border-collapse:collapse;margin:14px 0;min-width:min(100%,420px);background:#2b2d33;border-radius:14px;overflow:hidden}
+.prose th,.prose td{padding:9px 16px;text-align:left;border-bottom:1px solid #ffffff14}.prose th{background:#ffffff12;font-weight:800}.prose tr:last-child td{border-bottom:0}
+.prose .paper ul{padding-left:1.1em;margin-top:6px}
+.guides{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.guide-card{display:flex;flex-direction:column;gap:6px;padding:16px 20px;border-radius:18px;background:#2b2d33;border:1px solid #ffffff1a;color:#e6e6e6;text-decoration:none;transition:transform .15s,border-color .15s}
+.guide-card:hover{transform:translateY(-3px);border-color:#8ee02a}.guide-card b{color:#c9f27a;font-size:18px}.guide-card span{font-size:15px;color:#bdbdbd}.prose li{margin:.35em 0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding:6px 0 6px 52px;margin:10px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:38px;height:38px;border-radius:50%;background:linear-gradient(#8ee02a,#3f9c07);border:2px solid #2e7a05;font:18px/34px Bungee,sans-serif;text-align:center;color:#fff}
+.modes{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start}
+.paper{background:linear-gradient(#f8e3b6,#eed198);border:4px solid #e6b477;border-radius:18px;padding:16px 20px;color:#5a3f14}
+.paper h3{color:#5a3f14}.paper ul{margin:0}
+details{background:#2b2d33;border:1px solid #ffffff1a;border-radius:14px;padding:12px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:800}details p{margin:.6em 0 0;color:#d8d8d8}
+.cta{text-align:center;margin:48px 0 24px;padding:28px;border-radius:20px;background:#ffffff0a}
+.cta h2{margin-top:0}
+.foot{margin-top:48px;padding:32px 0 24px;background:#17181c;color:#a8a8a8;font-size:15px;text-align:center}.foot a{color:#d0d0d0}.foot p{margin:.5em 0}
+.ad-wrap{margin:28px auto;text-align:center}
+.ad-label{margin:0 0 6px;font-size:11px;letter-spacing:1px;color:#8a8a8a;text-transform:uppercase}
+.ad-wrap ins{min-height:100px}
+.ad-preview{display:flex;align-items:center;justify-content:center;height:250px;border:2px dashed #ffffff55;border-radius:12px;background:#ffffff0a;color:#cfcfcf;font-weight:800}
+.foot-app{font-weight:800;color:#e8e8e8;font-size:16px}
+.stores{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:12px 0 22px}
+.store{display:inline-flex;align-items:center;gap:10px;min-width:176px;padding:8px 18px 8px 14px;border-radius:12px;background:#000;border:1px solid #ffffff40;color:#fff!important;text-decoration:none;text-align:left;line-height:1.15;font-size:18px;font-weight:700;transition:transform .15s,border-color .15s}
+.store small{display:block;font-size:11px;font-weight:600;color:#cfcfcf}
+a.store:hover{transform:translateY(-2px);border-color:#8ee02a}
+.store.off{opacity:.55;cursor:default}
+</style>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Kingpes Relax","url":"https://relax.kingpes.net/","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://relax.kingpes.net/rock-paper-scissors/","name":"Rock Paper Scissors Online"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap top-in">
+<a class="logo" href="/"><img src="/favicon.png?v=e13c85d2" width="32" height="32" alt="">Kingpes Relax</a>
+<nav><a href="/rock-paper-scissors/">Rock Paper Scissors Online</a><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+</div></header>
+<main>
+<section class="feat">
+<div class="wrap feat-in">
+<div class="feat-text">
+<h1 class="hub-h1">Free online games</h1>
+<h2 class="feat-title"><a href="/rock-paper-scissors/">Rock Paper Scissors Online</a></h2>
+<p class="lead">The classic game of Rock Paper Scissors, now as real-time 1v1 duels against other players. Win to earn ⭐, climb the leaderboard, open an arena room or fight for the cup in tournaments.</p>
+<ul class="feats"><li><img src="/img/icons/rock.png" width="36" height="36" alt="">Real-time 1v1 duels</li><li><img src="/img/icons/heart.png" width="36" height="36" alt="">Heart-stake arena</li><li><img src="/img/icons/trophy.png" width="36" height="36" alt="">Knockout tournaments</li><li><img src="/img/icons/podium.png" width="36" height="36" alt="">Climb the leaderboard</li></ul>
+<div class="actions"><a class="btn btn-big" href="/play/?lang=en#/game/rps">PLAY NOW</a><a class="btn btn-ghost" href="/rock-paper-scissors/#how">Guide</a></div>
+<ul class="badges"><li>Free</li><li>No download</li><li>Real-time 1v1</li></ul>
+</div>
+<div class="phones sim-fan">
+<figure class="phone p-left"><img src="/img/shots/en/battle.jpg" width="518" height="1040" alt="Rock Paper Scissors Online battle screen: Rock, Paper, Scissors and the FIGHT button" loading="lazy"></figure>
+<figure class="phone p-right"><img src="/img/shots/en/result.jpg" width="518" height="1040" alt="End of match: score plus the stars and hearts won or lost" loading="lazy"></figure>
+<figure class="phone p-mid sim" role="img" aria-label="A simulated Rock Paper Scissors match between two players">
+<div class="sim-scr" data-l="{&quot;won&quot;:&quot;YOU WIN&quot;,&quot;lost&quot;:&quot;YOU LOSE&quot;,&quot;draw&quot;:&quot;YOU DRAW&quot;,&quot;youWin&quot;:&quot;YOU WIN&quot;,&quot;youLose&quot;:&quot;YOU LOSE&quot;,&quot;phrases&quot;:[&quot;Too easy!&quot;,&quot;Just luck 😏&quot;,&quot;Hurry up!&quot;,&quot;Good game&quot;]}">
+<div class="sim-pan sim-top">
+<div class="sim-who"><span class="sim-av" style="--r:#ff5fa2">🐸</span><span><b class="sim-name">bequyen</b><span class="sim-star">⭐ <span>x 9</span></span></span></div>
+<span class="sim-flags"><i class="on">🚩</i><i>🚩</i><i>🚩</i></span><span class="sim-lock" hidden>Locked in 🔒</span>
+</div>
+<div class="sim-pan sim-bot">
+<div class="sim-brow"><span class="sim-flags"><i class="on">🚩</i><i>🚩</i><i>🚩</i></span><span class="sim-star">⭐ <span>0</span></span></div>
+<div class="sim-bars"><i class="w"></i><i class="l"></i><i></i><i></i><i></i></div>
+<div class="sim-picks"><span class="sim-chat"><i></i><i></i><i></i></span><span><img src="/img/icons/rock.png" width="96" height="96" alt=""></span><span class="on"><img src="/img/icons/paper.png" width="96" height="96" alt=""></span><span><img src="/img/icons/scissors.png" width="96" height="96" alt=""></span></div>
+</div>
+<div class="sim-duel"><span class="sim-hand" data-s="t"><img src="/img/icons/rock.png" width="96" height="96" alt=""></span><span class="sim-hand" data-s="b"><img src="/img/icons/paper.png" width="96" height="96" alt=""></span><span class="sim-badge show win">YOU WIN</span><span class="sim-sec" hidden>3</span></div>
+<div class="sim-end" hidden><div class="sim-card"><div class="sim-ribbon">COMPLETE</div><div class="sim-big"></div><div class="sim-vs"><span class="sim-p"><span class="sim-av"></span><small></small></span><span class="sim-score"></span><span class="sim-p"><span class="sim-av"></span><small></small></span></div><div class="sim-delta"></div></div><span class="sim-ok">OK</span></div>
+</div>
+</figure>
+</div>
+<script>(()=>{const S=document.querySelector('.sim-scr');if(!S)return;
+const L=JSON.parse(S.dataset.l),H=['rock','paper','scissors'],$=(q,r=S)=>r.querySelector(q),$$=(q,r=S)=>[...r.querySelectorAll(q)];
+const N=['bequyen','Takasugi','HuyenTrang','nicole','QuocBao','jimmy','kentucky','MinhAnh','Sakura','TuanKiet','Lucas','ThuHa','Kenji','BaoNgoc','Mateo','DucHuy','Emma','LanChi','Oliver','PhuongVy','Yuki','HoangNam','Sofia','KhanhLinh'];
+const E=['🐻','🐱','🐶','🐰','🐸','🐵','🐧','🐹','🐼','🐨','🦊','🐯','🦁','🐮','🐷','🐔','🐙','🦄','🐲','🐳','🦉','🐢','🦋','🐬'];
+const R=['#ff5fa2','#8ee02a','#ffd24a','#4fc3ff','#b07cff','#ff8a3d','#ffffff'];
+const ST=['✊','✋','✌️','😂','😴','😎','🐔','👍','🔥','👑','😏','🤣'];
+const pick=a=>a[Math.random()*a.length|0],wait=ms=>new Promise(r=>setTimeout(r,ms));
+const top=$('.sim-top'),bot=$('.sim-bot'),duel=$('.sim-duel'),T=$('[data-s=t]',duel),B=$('[data-s=b]',duel),badge=$('.sim-badge'),sec=$('.sim-sec'),lock=$('.sim-lock'),end=$('.sim-end');
+let P,me,tick;
+function av(el,p){el.textContent=p.e;el.style.setProperty('--r',p.r)}
+function flags(el,n,last){$$('.sim-flags i',el).forEach((f,i)=>{const on=i<n;if(on&&!f.classList.contains('on')){f.classList.add('on','pop');if(i===2)f.classList.add('big');setTimeout(()=>f.classList.remove('pop','big'),700)}else if(!on)f.classList.remove('on')})}
+function bars(){const b=$$('.sim-bars i');b.forEach((x,i)=>x.className=i<me.f?'w':i<me.f+P.f?'l':'')}
+function hand(el,v){el.className='sim-hand'+(v==null?' empty':'');el.innerHTML=v==null?'':v<0?'<b>❔</b>':'<img src="/img/icons/'+H[v]+'.png" width="96" height="96" alt="">';if(v!=null){el.classList.remove('fly');void el.offsetWidth;el.classList.add('fly')}sec.classList.toggle('small',T.innerHTML!==''||B.innerHTML!=='')}
+function picks(v){$$('.sim-picks span:not(.sim-chat)').forEach((s,i)=>s.classList.toggle('on',i===v))}
+function bubble(mine){const d=document.createElement('span'),ph=Math.random()<.3;d.className='sim-bub '+(mine?'mine':'theirs')+(ph?' ph':'');d.textContent=ph?pick(L.phrases):pick(ST);S.appendChild(d);setTimeout(()=>d.remove(),1550)}
+function match(){P={n:pick(N),e:pick(E),r:pick(R),s:Math.random()*40|0,f:0};me={n:pick(N.filter(x=>x!==P.n)),e:pick(E.filter(x=>x!==P.e)),r:pick(R),s:Math.random()*30|0,f:0};
+av($('.sim-av',top),P);$('.sim-name',top).textContent=P.n;$('.sim-star span',top).textContent='x '+P.s;$('.sim-star span',bot).textContent=me.s;flags(top,0);flags(bot,0);bars()}
+async function round(){badge.className='sim-badge';hand(T,null);hand(B,null);picks(-1);lock.hidden=true;
+let s=1;sec.textContent=s;sec.hidden=false;tick=setInterval(()=>{if(s<10)sec.textContent=++s},1000);
+const mt=Math.random()*3|0,mb=Math.random()*3|0,dt=700+Math.random()*2600,db=700+Math.random()*2600;
+if(Math.random()<.45)setTimeout(()=>bubble(Math.random()<.5),300+Math.random()*2200);
+setTimeout(()=>{hand(T,-1);lock.hidden=false},dt);setTimeout(()=>{picks(mb);hand(B,mb)},db);
+await wait(Math.max(dt,db)+500);clearInterval(tick);lock.hidden=true;hand(T,mt);
+const r=(mb-mt+3)%3;if(r===1)me.f++;if(r===2)P.f++;
+sec.hidden=true;badge.textContent=r===0?L.draw:r===1?L.won:L.lost;badge.className='sim-badge show '+(r===0?'draw':r===1?'win':'lose');
+flags(top,P.f);flags(bot,me.f);bars();await wait(2000)}
+async function result(){const w=me.f>2,a=$$('.sim-av',end),sm=$$('.sim-p small',end);av(a[0],me);av(a[1],P);sm[0].textContent=me.n;sm[1].textContent=P.n;
+$('.sim-big',end).textContent=w?L.youWin:L.youLose;$('.sim-score',end).textContent=me.f+' : '+P.f;
+$('.sim-delta',end).innerHTML=w?'<span>👑 +1</span><span>⭐ +1</span>':'<span>💀 +1</span><span>⭐ -1</span><span>❤️ -1</span>';
+$('.sim-delta',end).className='sim-delta'+(w?' w':'');badge.className='sim-badge';end.hidden=false;await wait(3200);end.hidden=true}
+async function loop(){await wait(2500);for(;;){match();while(me.f<3&&P.f<3)await round();await result()}}
+loop()})();
+</script>
+</div>
+</section>
+
+
+<section class="wrap about">
+<h2>About Kingpes Relax</h2>
+<p>Kingpes Relax is a home for small, quick, relaxing games. Every game runs straight in your browser: open the page and play, no app download.</p>
+</section>
+<div class="wrap"><section class="guides-sec"><h2>Rock Paper Scissors guides</h2><div class="guides"><a class="guide-card" href="/rock-paper-scissors/rules/"><b>Rock Paper Scissors Rules</b><span>The complete rules of Rock Paper Scissors: hand signs, what beats what, ties, match formats, fair-play etiquette and popular variants like Lizard Spock.</span></a><a class="guide-card" href="/rock-paper-scissors/how-to-win/"><b>How to Win at Rock Paper Scissors</b><span>Rock Paper Scissors is not pure luck against humans. Eight strategies based on how real players behave: win-stay lose-shift, the double rule, openers and more.</span></a><a class="guide-card" href="/rock-paper-scissors/odds/"><b>Rock Paper Scissors Odds</b><span>Rock Paper Scissors probability explained: tie chances, how long a match lasts, comeback odds and how a small edge per round becomes a big edge per match.</span></a></div></section></div>
+</main>
+<footer class="foot"><div class="wrap">
+<p class="foot-app">Play on your phone</p>
+<div class="stores"><span class="store off" aria-disabled="true"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="#34a853" d="M4 2.6 14.2 12 4 21.4c-.4-.2-.6-.6-.6-1.1V3.7c0-.5.2-.9.6-1.1z"/><path fill="#fbbc04" d="m17.6 8.9 3.1 1.8c.9.5.9 2.1 0 2.6l-3.1 1.8L14.2 12z"/><path fill="#ea4335" d="M14.2 12 4 21.4c.3.2.8.2 1.2 0l12.4-7.1z"/><path fill="#4285f4" d="M5.2 2.6c-.4-.2-.9-.2-1.2 0L14.2 12l3.4-3.1z"/></svg><span><small>Coming soon on</small>Google Play</span></span><span class="store off" aria-disabled="true"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.3.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1-2.8-4.2zM13.9 5.1c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg><span><small>Coming soon on</small>App Store</span></span></div>
+<p><strong>Kingpes Relax</strong> · Free casual games in your browser.</p>
+<p><a href="/" lang="en">English</a> · <a href="/vi/" lang="vi">Tiếng Việt</a> · <a href="/terms/">Terms of Use</a> · <a href="/privacy/">Privacy Policy</a></p>
+<p>© 2026 Kingpes</p>
+</div></footer>
+</body>
+</html>
